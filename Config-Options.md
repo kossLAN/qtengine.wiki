@@ -34,6 +34,7 @@
 | `dialogButtonBoxLayout` | int | `0` | Order of the OK/Cancel/etc. buttons in dialogs. See [values](#dialogbuttonboxlayout). |
 | `keyboardScheme` | int | `2` | Which platform's standard shortcuts to follow. See [values](#keyboardscheme). |
 | `uiEffects` | int | `0` | Bitmask of UI animations to turn on. See [values](#uieffects). |
+| `dialogTheme` | string | `""` | Passthrough dialog theme to a different theme. |
 
 ### `toolButtonStyle`
 
